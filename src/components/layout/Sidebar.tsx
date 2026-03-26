@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation'
 import { signOut, useSession } from 'next-auth/react'
 import {
   LayoutDashboard, Users, FolderKanban, ScrollText,
-  Settings, LogOut, Shield, ChevronDown, Gamepad2
+  Settings, LogOut, Shield, Gamepad2
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import type { SessionUser } from '@/types'

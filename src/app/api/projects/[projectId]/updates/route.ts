@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from 'next/server'
+import { NextResponse } from 'next/server'
 import { connectDB } from '@/lib/db'
 import { UpdateLog } from '@/server/models/Logs'
 import Project from '@/server/models/Project'
